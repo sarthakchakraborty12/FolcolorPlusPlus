@@ -1,4 +1,4 @@
-# Folcolor™: The Windows folder color utility
+# Folcolor++: Fork Of The Classic Windows folder color utility Folcolor™
 ## Open Source, 100% free, minimalist, and secure.
 
 ![GitHub](https://img.shields.io/github/license/kweatherman/Folcolor)
